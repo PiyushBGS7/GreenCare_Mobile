@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GreenCycle Mobile by Tech for Tomorrow — A sustainability platform promoting responsible smartphone Repair, Reuse, and Recycle aligned with UN SDG 12." />
+  <title>GreenCycle Mobile — Give Your Old Phone a New Life</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Decorative Floating Blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <!-- 1. NAVBAR -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand">
+        <img src="assets/logo.svg" alt="GreenCycle Mobile Logo" class="brand-logo" width="42" height="42" />
+        <div class="brand-text">
+          <span class="brand-name">GreenCycle</span>
+          <span class="brand-tag">Mobile</span>
+        </div>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#register" class="nav-link">Register Device</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#impact" class="nav-link">Impact</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+        <a href="#register" class="btn btn-primary nav-cta">Register Device</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="pill-badge">
+            <span class="dot-indicator" aria-hidden="true"></span>
+            UN SDG 12 • Responsible Consumption
+          </div>
+          <h1 class="hero-title">Give Your Old Phone a New Life</h1>
+          <p class="hero-subtitle">
+            Every smartphone holds value beyond its first owner. Join GreenCycle Mobile to repair broken screens, donate working devices to learners, or responsibly recycle e-waste — one phone at a time.
+          </p>
+          <div class="hero-actions">
+            <a href="#register" class="btn btn-primary btn-lg">
+              <span>Register Your Device</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#services" class="btn btn-secondary btn-lg">Explore Services</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="mini-stat-pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+              <span>Privacy-First Tracking</span>
+            </div>
+            <div class="mini-stat-pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
+                <path d="M21 3v5h-5"></path>
+              </svg>
+              <span>Circular Lifecycle</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-card clay-card">
+            <img src="assets/hero-phone.svg" alt="Illustration of a smartphone surrounded by green recycling leaves" class="hero-illustration" />
+          </div>
+
+          <!-- Floating Claymorphism Cards -->
+          <div class="floating-clay floating-card-1">
+            <div class="floating-icon icon-mint">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>3R Pathways</strong>
+              <span>Repair • Reuse • Recycle</span>
+            </div>
+          </div>
+
+          <div class="floating-clay floating-card-2">
+            <div class="floating-icon icon-coral">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>Zero Fake Metrics</strong>
+              <span>Real Local Impact</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="dashboard-disclaimer reveal">
+          <strong>Note:</strong> Dashboard statistics reflect only local prototype registrations stored in your browser and do not represent verified environmental outcomes, CO₂ savings, or physical waste recycled.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">What We Offer</span>
+          <h2 class="section-title">Choose the Right Path for Your Phone</h2>
+          <p class="section-desc">
+            Whether your smartphone needs a quick fix, a second home, or safe material recovery, GreenCycle Mobile guides you to the most sustainable choice.
+          </p>
+        </div>
+
+        <div class="cards-grid three-cols">
+          <article class="clay-card service-card reveal">
+            <div class="card-icon icon-sage">
+              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+            </div>
+            <h3>Repair &amp; Restore</h3>
+            <p>
+              Extend your device's lifespan by fixing cracked screens, weak batteries, or charging ports instead of buying new.
+            </p>
+            <button type="button" class="btn btn-soft select-action-btn" data-action="Repair" data-condition="Needs Repair">
+              Choose Repair
+            </button>
+          </article>
+
+          <article class="clay-card service-card reveal">
+            <div class="card-icon icon-coral">
+              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+              </svg>
+            </div>
+            <h3>Reuse &amp; Donate</h3>
+            <p>
+              Pass on working smartphones to students, community members, or family so functional hardware keeps serving people.
+            </p>
+            <button type="button" class="btn btn-soft select-action-btn" data-action="Reuse/Donate" data-condition="Working">
+              Donate Device
+            </button>
+          </article>
+
+          <article class="clay-card service-card reveal">
+            <div class="card-icon icon-teal">
+              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"></path>
+                <path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12"></path>
+                <path d="m14 16-3 3 3 3"></path>
+                <path d="M8.293 13.596 7.196 9.5 3.1 10.598"></path>
+                <path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843"></path>
+                <path d="m13.378 9.633 4.096 1.098 1.097-4.096"></path>
+              </svg>
+            </div>
+            <h3>E-Waste Recycle</h3>
+            <p>
+              Safely retire non-working phones through responsible e-waste handling that prevents toxic battery leaks and recovers metals.
+            </p>
+            <button type="button" class="btn btn-soft select-action-btn" data-action="Recycle" data-condition="Not Working">
+              Recycle Safely
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HOW IT WORKS -->
+    <section class="section section-tinted" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Simple 4-Step Flow</span>
+          <h2 class="section-title">How GreenCycle Mobile Works</h2>
+          <p class="section-desc">
+            From registration to tracking your sustainability impact, every step is transparent and stored locally in your browser.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="clay-card step-card reveal">
+            <span class="step-number">01</span>
+            <h3>Register Your Phone</h3>
+            <p>Enter your phone model and basic contact details in our quick registration form.</p>
+          </div>
+          <div class="clay-card step-card reveal">
+            <span class="step-number">02</span>
+            <h3>Select Its Condition</h3>
+            <p>Indicate whether the device is Working, Needs Repair, or Not Working.</p>
+          </div>
+          <div class="clay-card step-card reveal">
+            <span class="step-number">03</span>
+            <h3>Choose an Action</h3>
+            <p>Pick Repair, Reuse/Donate, or Recycle based on your phone's current state.</p>
+          </div>
+          <div class="clay-card step-card reveal">
+            <span class="step-number">04</span>
+            <h3>Track Your Contribution</h3>
+            <p>View your registered devices and watch your live Impact Dashboard update immediately.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DEVICE REGISTRATION -->
+    <section class="section" id="register">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Take Action Now</span>
+          <h2 class="section-title">Register Your Smartphone</h2>
+          <p class="section-desc">
+            Log a device for Repair, Reuse/Donation, or Recycling. All records are saved persistently in your browser's localStorage.
+          </p>
+        </div>
+
+        <div class="register-layout">
+          <div class="clay-card form-card reveal">
+            <form id="deviceForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="ownerName">Full Name <span class="required">*</span></label>
+                  <input type="text" id="ownerName" name="ownerName" placeholder="e.g., Aarav Sharma" autocomplete="name" required />
+                  <small class="error-msg" id="ownerNameError" aria-live="polite"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="ownerEmail">Email Address <span class="required">*</span></label>
+                  <input type="email" id="ownerEmail" name="ownerEmail" placeholder="e.g., aarav@example.com" autocomplete="email" required />
+                  <small class="error-msg" id="ownerEmailError" aria-live="polite"></small>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phoneModel">Phone Model <span class="required">*</span></label>
+                  <input type="text" id="phoneModel" name="phoneModel" placeholder="e.g., Pixel 6a, Galaxy A52, iPhone 12" required />
+                  <small class="error-msg" id="phoneModelError" aria-live="polite"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="deviceCondition">Device Condition <span class="required">*</span></label>
+                  <select id="deviceCondition" name="deviceCondition" required>
+                    <option value="">Select condition...</option>
+                    <option value="Working">Working</option>
+                    <option value="Needs Repair">Needs Repair</option>
+                    <option value="Not Working">Not Working</option>
+                  </select>
+                  <small class="error-msg" id="deviceConditionError" aria-live="polite"></small>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="preferredAction">Preferred Action <span class="required">*</span></label>
+                <select id="preferredAction" name="preferredAction" required>
+                  <option value="">Select preferred action...</option>
+                  <option value="Repair">Repair</option>
+                  <option value="Reuse/Donate">Reuse/Donate</option>
+                  <option value="Recycle">Recycle</option>
+                </select>
+                <small class="error-msg" id="preferredActionError" aria-live="polite"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="deviceDescription">Issue or Notes <span class="optional">(Optional)</span></label>
+                <textarea id="deviceDescription" name="deviceDescription" rows="3" maxlength="300" placeholder="Describe any issues (e.g., battery drains fast, cracked screen) or donation notes..."></textarea>
+              </div>
+
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label" for="consentCheckbox">
+                  <input type="checkbox" id="consentCheckbox" name="consentCheckbox" required />
+                  <span>I understand this academic prototype stores my device entry locally in this browser's LocalStorage (unencrypted) and that clearing browser data will erase saved records. <span class="required">*</span></span>
+                </label>
+                <small class="error-msg" id="consentError" aria-live="polite"></small>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-lg">Register Device</button>
+                <button type="reset" class="btn btn-secondary">Clear Form</button>
+              </div>
+
+              <div id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+
+          <aside class="clay-card info-sidebar reveal">
+            <h3>Quick Decision Guide</h3>
+            <ul class="guide-list">
+              <li>
+                <span class="badge badge-repair">Repair</span>
+                <p>Best when the phone turns on but has a cracked screen, weak battery, or port issue.</p>
+              </li>
+              <li>
+                <span class="badge badge-reuse">Reuse/Donate</span>
+                <p>Ideal for working phones you no longer use — wipe data and pass them on.</p>
+              </li>
+              <li>
+                <span class="badge badge-recycle">Recycle</span>
+                <p>Choose this for dead, water-damaged, or obsolete phones so materials are safely recovered.</p>
+              </li>
+            </ul>
+            <div class="privacy-note">
+              <strong>Privacy &amp; Storage Notice:</strong> Only masked email addresses are shown on device cards. All data stays in your browser's <code>localStorage</code>, which is <strong>not encrypted</strong> and should not be used for sensitive personal data. Clearing browser site data may erase your saved registrations.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. DEVICE MANAGEMENT -->
+    <section class="section section-tinted" id="devices">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Your Local Records</span>
+          <h2 class="section-title">Registered Devices</h2>
+          <p class="section-desc">
+            Manage your submitted smartphones, filter by action or condition, inspect details, or remove entries.
+          </p>
+        </div>
+
+        <!-- Corrupted Storage Warning -->
+        <div id="storageWarningBanner" class="clay-card-sm storage-warning" role="alert" hidden></div>
+
+        <!-- Filter Controls -->
+        <div class="clay-card filter-bar reveal">
+          <div class="filter-controls">
+            <div class="filter-group">
+              <label for="filterAction">Filter by Action</label>
+              <select id="filterAction">
+                <option value="All">All Actions</option>
+                <option value="Repair">Repair</option>
+                <option value="Reuse/Donate">Reuse/Donate</option>
+                <option value="Recycle">Recycle</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="filterCondition">Filter by Condition</label>
+              <select id="filterCondition">
+                <option value="All">All Conditions</option>
+                <option value="Working">Working</option>
+                <option value="Needs Repair">Needs Repair</option>
+                <option value="Not Working">Not Working</option>
+              </select>
+            </div>
+            <button type="button" id="resetFiltersBtn" class="btn btn-secondary">Reset Filters</button>
+          </div>
+          <div class="record-count" id="recordCountLabel">Showing 0 devices</div>
+        </div>
+
+        <!-- Local Data Management Bar -->
+        <div class="clay-card data-mgmt-bar reveal">
+          <div class="data-mgmt-info">
+            <h3>Local Data Backup &amp; Reset</h3>
+            <p>Export your saved devices as a JSON backup file, import a previous backup, or clear all local records from this browser.</p>
+          </div>
+          <div class="data-mgmt-actions">
+            <button type="button" id="exportDataBtn" class="btn btn-soft">Export Data (JSON)</button>
+            <button type="button" id="importDataBtn" class="btn btn-secondary">Import Data (JSON)</button>
+            <input type="file" id="importFileInput" accept=".json,application/json" class="sr-only" aria-label="Choose JSON backup file to import" />
+            <button type="button" id="clearAllDataBtn" class="btn btn-danger-soft">Clear All Data</button>
+          </div>
+          <div id="dataMgmtFeedback" class="form-feedback full-span" role="status" aria-live="polite" hidden></div>
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyDevicesState" class="clay-card empty-state reveal" hidden>
+          <div class="empty-icon" aria-hidden="true">
+            <svg class="icon-xl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="7" y="2" width="10" height="20" rx="2.5"></rect>
+              <path d="M12 18h.01"></path>
+            </svg>
+          </div>
+          <h3>No Devices Registered Yet</h3>
+          <p id="emptyStateMessage">Register your first smartphone above to start tracking your Repair, Reuse, and Recycle impact.</p>
+          <a href="#register" class="btn btn-primary">Register a Device</a>
+        </div>
+
+        <!-- Device Cards Grid -->
+        <div id="devicesGrid" class="cards-grid three-cols"></div>
+      </div>
+    </section>
+
+    <!-- 7. REPAIR SECTION -->
+    <section class="section" id="repair-guide">
+      <div class="container">
+        <div class="split-section">
+          <div class="split-content reveal">
+            <span class="section-eyebrow">Extend Device Lifespan</span>
+            <h2 class="section-title">Smartphone Repair &amp; Care</h2>
+            <p class="section-desc-left">
+              Manufacturing a new smartphone accounts for over 75% of its lifetime carbon footprint. Fixing common issues keeps hardware in use years longer.
+            </p>
+
+            <div class="issue-cards">
+              <div class="clay-card-sm issue-item">
+                <h4>Cracked Screen</h4>
+                <p>Use a tempered glass protector and replace damaged displays early to prevent moisture intrusion.</p>
+              </div>
+              <div class="clay-card-sm issue-item">
+                <h4>Battery Drain</h4>
+                <p>Keep charge levels between 20% and 80% when possible, and swap aging batteries instead of replacing the phone.</p>
+              </div>
+              <div class="clay-card-sm issue-item">
+                <h4>Charging Port Issues</h4>
+                <p>Gently clear lint with a wooden toothpick (never metal) before assuming the port is broken.</p>
+              </div>
+              <div class="clay-card-sm issue-item">
+                <h4>Software Slowdown</h4>
+                <p>Free up 15–20% storage, uninstall unused apps, and install security updates for smoother performance.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="clay-card mini-form-card reveal">
+            <h3>Quick Repair Interest</h3>
+            <p>Have a phone that needs fixing? Log a repair request directly to your tracker.</p>
+            <form id="repairInterestForm" novalidate>
+              <div class="form-group">
+                <label for="repairName">Your Name <span class="required">*</span></label>
+                <input type="text" id="repairName" placeholder="e.g., Meera Nair" required />
+                <small class="error-msg" id="repairNameError" aria-live="polite"></small>
+              </div>
+              <div class="form-group">
+                <label for="repairEmail">Email <span class="required">*</span></label>
+                <input type="email" id="repairEmail" placeholder="e.g., meera@example.com" required />
+                <small class="error-msg" id="repairEmailError" aria-live="polite"></small>
+              </div>
+              <div class="form-group">
+                <label for="repairModel">Phone Model <span class="required">*</span></label>
+                <input type="text" id="repairModel" placeholder="e.g., OnePlus Nord" required />
+                <small class="error-msg" id="repairModelError" aria-live="polite"></small>
+              </div>
+              <div class="form-group">
+                <label for="repairIssue">Common Problem</label>
+                <select id="repairIssue">
+                  <option value="Cracked Screen">Cracked Screen</option>
+                  <option value="Battery Replacement">Battery Replacement</option>
+                  <option value="Charging Port Issue">Charging Port Issue</option>
+                  <option value="Software / Storage Slowdown">Software / Storage Slowdown</option>
+                  <option value="Other Repair">Other Repair</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary full-width">Submit Repair Interest</button>
+              <div id="repairFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. REUSE & DONATION SECTION -->
+    <section class="section section-tinted" id="reuse-donate">
+      <div class="container">
+        <div class="split-section reverse-on-desktop">
+          <div class="clay-card mini-form-card reveal">
+            <h3>Donation Interest Form</h3>
+            <p>Have a working phone sitting in a drawer? Log it for Reuse &amp; Donation.</p>
+            <form id="donationInterestForm" novalidate>
+              <div class="form-group">
+                <label for="donateName">Your Name <span class="required">*</span></label>
+                <input type="text" id="donateName" placeholder="e.g., Rohan Verma" required />
+                <small class="error-msg" id="donateNameError" aria-live="polite"></small>
+              </div>
+              <div class="form-group">
+                <label for="donateEmail">Email <span class="required">*</span></label>
+                <input type="email" id="donateEmail" placeholder="e.g., rohan@example.com" required />
+                <small class="error-msg" id="donateEmailError" aria-live="polite"></small>
+              </div>
+              <div class="form-group">
+                <label for="donateModel">Working Phone Model <span class="required">*</span></label>
+                <input type="text" id="donateModel" placeholder="e.g., Redmi Note 10" required />
+                <small class="error-msg" id="donateModelError" aria-live="polite"></small>
+              </div>
+              <div class="form-group">
+                <label for="donateNotes">Accessories Included <span class="optional">(Optional)</span></label>
+                <input type="text" id="donateNotes" placeholder="e.g., Charger, case, factory reset done" />
+              </div>
+              <button type="submit" class="btn btn-primary full-width">Submit Donation Interest</button>
+              <div id="donateFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+
+          <div class="split-content reveal">
+            <span class="section-eyebrow">Bridge the Digital Divide</span>
+            <h2 class="section-title">Reuse &amp; Donate Working Phones</h2>
+            <p class="section-desc-left">
+              A 3-year-old smartphone still handles study apps, video calls, and online courses effortlessly. Donating unused working phones empowers students and reduces demand for new manufacturing.
+            </p>
+            <ul class="checklist-card clay-card-sm">
+              <li>Back up your photos, contacts, and important files.</li>
+              <li>Sign out of Google / Apple accounts before resetting.</li>
+              <li>Perform a full factory reset and remove SIM &amp; SD cards.</li>
+              <li>Include a working cable or protective case if available.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. E-WASTE RECYCLING SECTION -->
+    <section class="section" id="recycling-guide">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Safe End-of-Life Handling</span>
+          <h2 class="section-title">Responsible E-Waste Recycling</h2>
+          <p class="section-desc">
+            Never throw old phones into household trash. Follow these essential safety steps before handing over non-working devices to an authorized e-waste collection center.
+          </p>
+        </div>
+
+        <div class="cards-grid three-cols">
+          <article class="clay-card info-card reveal">
+            <div class="card-icon icon-teal">
+              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <h3>Backup, Sign Out &amp; Reset</h3>
+            <p>
+              Before recycling, back up important photos and files, sign out of all personal cloud accounts, remove SIM and microSD memory cards, and perform a full factory reset.
+            </p>
+          </article>
+
+          <article class="clay-card info-card reveal">
+            <div class="card-icon icon-coral">
+              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="6" y="7" width="12" height="14" rx="2"></rect>
+                <path d="M10 3h4v4h-4z"></path>
+                <path d="M12 11v6"></path>
+                <path d="M9 14h6"></path>
+              </svg>
+            </div>
+            <h3>Safe Battery Handling</h3>
+            <p>
+              Damaged or swollen lithium-ion batteries pose a fire risk. Never puncture, crush, or attempt to pry out a swollen battery at home — keep it cool, dry, and away from heat.
+            </p>
+          </article>
+
+          <article class="clay-card info-card reveal">
+            <div class="card-icon icon-sage">
+              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <h3>Authorized Recycling Channels</h3>
+            <p>
+              Hand over non-working phones only to authorized municipal e-waste collection programs or official manufacturer take-back channels for safe material recovery.
+            </p>
+          </article>
+        </div>
+
+        <div class="clay-card-sm prototype-disclaimer reveal">
+          <strong>Educational Prototype Notice:</strong> GreenCycle Mobile is an awareness and registration prototype created for academic demonstration. It does <strong>not</strong> physically collect, transport, or recycle smartphones, and no third-party collection center addresses or partnerships are claimed.
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. IMPACT DASHBOARD -->
+    <section class="section section-tinted" id="impact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Live Local Analytics</span>
+          <h2 class="section-title">Sustainability Impact Dashboard</h2>
+          <p class="section-desc">
+            Every number below is calculated dynamically from your actual registered devices in localStorage — starting at zero with no fabricated statistics.
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="clay-card stat-card reveal">
+            <span class="stat-label">Total Devices Registered</span>
+            <strong class="stat-value" id="statTotal">0</strong>
+            <span class="stat-sub">Local prototype records</span>
+          </div>
+          <div class="clay-card stat-card reveal">
+            <span class="stat-label">Repair Registrations</span>
+            <strong class="stat-value text-sage" id="statRepair">0</strong>
+            <span class="stat-sub">Repair pathway entries</span>
+          </div>
+          <div class="clay-card stat-card reveal">
+            <span class="stat-label">Reuse &amp; Donation Registrations</span>
+            <strong class="stat-value text-coral" id="statReuse">0</strong>
+            <span class="stat-sub">Reuse pathway entries</span>
+          </div>
+          <div class="clay-card stat-card reveal">
+            <span class="stat-label">Recycling Registrations</span>
+            <strong class="stat-value text-teal" id="statRecycle">0</strong>
+            <span class="stat-sub">Recycling pathway entries</span>
+          </div>
+        </div>
+
+        <div class="dashboard-visuals">
+          <div class="clay-card progress-panel reveal">
+            <h3>Action Breakdown</h3>
+            <div class="progress-item">
+              <div class="progress-head">
+                <span>Repair</span>
+                <span id="pctRepair">0%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill fill-sage" id="barRepair" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <div class="progress-item">
+              <div class="progress-head">
+                <span>Reuse / Donate</span>
+                <span id="pctReuse">0%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill fill-coral" id="barReuse" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <div class="progress-item">
+              <div class="progress-head">
+                <span>Recycle</span>
+                <span id="pctRecycle">0%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill fill-teal" id="barRecycle" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="clay-card chart-panel reveal">
+            <h3>Distribution Chart</h3>
+            <div class="donut-wrapper">
+              <svg viewBox="0 0 160 160" class="donut-svg" id="impactChart" role="img" aria-label="Device action distribution donut chart">
+                <circle cx="80" cy="80" r="58" fill="none" stroke="#E4EFE9" stroke-width="20"></circle>
+                <circle cx="80" cy="80" r="58" fill="none" stroke="#4A9B76" stroke-width="20" stroke-dasharray="0 364.42" stroke-linecap="round" transform="rotate(-90 80 80)" id="segRepair"></circle>
+                <circle cx="80" cy="80" r="58" fill="none" stroke="#E07A5F" stroke-width="20" stroke-dasharray="0 364.42" stroke-linecap="round" transform="rotate(-90 80 80)" id="segReuse"></circle>
+                <circle cx="80" cy="80" r="58" fill="none" stroke="#2D7D8C" stroke-width="20" stroke-dasharray="0 364.42" stroke-linecap="round" transform="rotate(-90 80 80)" id="segRecycle"></circle>
+                <text x="80" y="76" text-anchor="middle" class="donut-total" id="chartTotalText">0</text>
+                <text x="80" y="96" text-anchor="middle" class="donut-label">Devices</text>
+              </svg>
+              <ul class="chart-legend">
+                <li><span class="legend-dot dot-sage"></span> Repair</li>
+                <li><span class="legend-dot dot-coral"></span> Reuse / Donate</li>
+                <li><span class="legend-dot dot-teal"></span> Recycle</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <p class="dashboard-disclaimer reveal">
+          <strong>Note:</strong> Dashboard statistics reflect only local prototype registrations stored in your browser and do not represent verified environmental outcomes, CO₂ savings, or physical waste recycled.
+        </p>
+      </div>
+    </section>
+
+    <!-- 11. SDG SECTION -->
+    <section class="section" id="sdg">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Global Goals Alignment</span>
+          <h2 class="section-title">Supporting UN Sustainable Development Goals</h2>
+          <p class="section-desc">
+            GreenCycle Mobile is designed around UN SDG 12 while creating positive ripple effects across education, innovation, and climate action.
+          </p>
+        </div>
+
+        <div class="sdg-grid">
+          <article class="clay-card sdg-card reveal">
+            <span class="sdg-badge sdg-12">SDG 12</span>
+            <h3>Responsible Consumption &amp; Production</h3>
+            <p>Encourages repairing, reusing, and recycling smartphones to cut electronic waste and extend product lifecycles.</p>
+          </article>
+
+          <article class="clay-card sdg-card reveal">
+            <span class="sdg-badge sdg-4">SDG 4</span>
+            <h3>Quality Education</h3>
+            <p>Channeling working donated phones to students helps bridge the digital divide and expands access to learning tools.</p>
+          </article>
+
+          <article class="clay-card sdg-card reveal">
+            <span class="sdg-badge sdg-9">SDG 9</span>
+            <h3>Industry, Innovation &amp; Infrastructure</h3>
+            <p>Promotes circular-economy thinking and repair-friendly habits that make digital infrastructure more sustainable.</p>
+          </article>
+
+          <article class="clay-card sdg-card reveal">
+            <span class="sdg-badge sdg-13">SDG 13</span>
+            <h3>Climate Action</h3>
+            <p>Keeping existing phones in use lowers demand for energy-intensive mining and manufacturing, reducing carbon emissions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. ABOUT & FOOTER -->
+    <section class="section section-tinted" id="about">
+      <div class="container">
+        <div class="clay-card about-card reveal">
+          <div class="about-content">
+            <span class="section-eyebrow">About the Project</span>
+            <h2>Built by Team Tech for Tomorrow</h2>
+            <p>
+              <strong>GreenCycle Mobile</strong> is a student-built sustainability prototype created by <strong>Tech for Tomorrow</strong>. Our mission is to make responsible smartphone stewardship effortless — helping everyday users decide whether to repair, donate, or safely recycle their old devices while visualizing their real impact.
+            </p>
+          </div>
+          <div class="about-meta">
+            <div class="meta-pill">Project: GreenCycle Mobile</div>
+            <div class="meta-pill">Team: Tech for Tomorrow</div>
+            <div class="meta-pill">Primary Goal: UN SDG 12</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <img src="assets/logo.svg" alt="GreenCycle Mobile Logo" class="brand-logo" width="38" height="38" />
+          <div class="brand-text">
+            <span class="brand-name">GreenCycle</span>
+            <span class="brand-tag">Mobile</span>
+          </div>
+        </a>
+        <p class="footer-note">
+          Encouraging circular smartphone habits — Repair, Reuse, and Recycle for a cleaner planet.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#register">Register Device</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#impact">Impact Dashboard</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Pathways</h4>
+        <ul>
+          <li><a href="#repair-guide">Repair Guide</a></li>
+          <li><a href="#reuse-donate">Reuse &amp; Donate</a></li>
+          <li><a href="#recycling-guide">E-Waste Recycling</a></li>
+          <li><a href="#sdg">UN SDG Alignment</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> GreenCycle Mobile • Team Tech for Tomorrow. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- View Device Details Modal -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle" hidden>
+    <div class="clay-card modal-card">
+      <div class="modal-header">
+        <h3 id="detailModalTitle">Device Details</h3>
+        <button type="button" class="modal-close" id="closeDetailModal" aria-label="Close details modal">&times;</button>
+      </div>
+      <div class="modal-body" id="detailModalBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="closeDetailBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirm Delete Modal -->
+  <div class="modal-backdrop" id="deleteModal" role="dialog" aria-modal="true" aria-labelledby="deleteModalTitle" hidden>
+    <div class="clay-card modal-card modal-sm">
+      <div class="modal-header">
+        <h3 id="deleteModalTitle">Confirm Deletion</h3>
+        <button type="button" class="modal-close" id="closeDeleteModal" aria-label="Close delete confirmation">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>Are you sure you want to remove <strong id="deleteDeviceName">this device</strong> from your local records? This will also update your Impact Dashboard.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="cancelDeleteBtn">Cancel</button>
+        <button type="button" class="btn btn-danger" id="confirmDeleteBtn">Delete Record</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirm Import Modal -->
+  <div class="modal-backdrop" id="importModal" role="dialog" aria-modal="true" aria-labelledby="importModalTitle" hidden>
+    <div class="clay-card modal-card modal-sm">
+      <div class="modal-header">
+        <h3 id="importModalTitle">Confirm Data Import</h3>
+        <button type="button" class="modal-close" id="closeImportModal" aria-label="Close import confirmation">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="importSummaryText">Ready to import valid device records.</p>
+        <div class="import-mode-group">
+          <label class="checkbox-label" for="importReplaceCheckbox">
+            <input type="checkbox" id="importReplaceCheckbox" />
+            <span>Replace all existing local records instead of merging (duplicates are skipped automatically when merging).</span>
+          </label>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="cancelImportBtn">Cancel</button>
+        <button type="button" class="btn btn-primary" id="confirmImportBtn">Import Records</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirm Clear All Data Modal -->
+  <div class="modal-backdrop" id="clearAllModal" role="dialog" aria-modal="true" aria-labelledby="clearAllModalTitle" hidden>
+    <div class="clay-card modal-card modal-sm">
+      <div class="modal-header">
+        <h3 id="clearAllModalTitle">Clear All Local Data?</h3>
+        <button type="button" class="modal-close" id="closeClearAllModal" aria-label="Close clear all confirmation">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>This will permanently erase <strong id="clearAllCountText">all</strong> registered device records from your browser's LocalStorage and reset the Impact Dashboard to 0. Export a JSON backup first if you want to keep a copy.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="cancelClearAllBtn">Cancel</button>
+        <button type="button" class="btn btn-danger" id="confirmClearAllBtn">Yes, Erase All</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

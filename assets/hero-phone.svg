@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" fill="none" role="img" aria-label="Smartphone surrounded by eco-friendly leaves and recycling elements">
+  <defs>
+    <linearGradient id="blobGrad1" x1="60" y1="40" x2="460" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D8EFE3"/>
+      <stop offset="100%" stop-color="#BEE3D0"/>
+    </linearGradient>
+    <linearGradient id="phoneBody" x1="175" y1="65" x2="345" y2="375" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECF6F1"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="190" y1="95" x2="330" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E4F5EC"/>
+      <stop offset="100%" stop-color="#C9EBD9"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7BC8A4"/>
+      <stop offset="100%" stop-color="#3E8E68"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#2B5B44" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- Organic background clay blob -->
+  <path d="M98 156C125 82 208 42 294 52C380 62 452 126 456 214C460 302 396 382 302 394C208 406 102 356 76 276C58 220 71 230 98 156Z" fill="url(#blobGrad1)"/>
+
+  <!-- Decorative floating circles -->
+  <circle cx="96" cy="112" r="24" fill="#F9F5EB" filter="url(#softShadow)"/>
+  <circle cx="424" cy="128" r="18" fill="#A3DEC0"/>
+  <circle cx="412" cy="338" r="28" fill="#F9F5EB" filter="url(#softShadow)"/>
+  <circle cx="116" cy="332" r="16" fill="#89D2AF"/>
+
+  <!-- Left Eco Leaf -->
+  <path d="M168 232C112 228 84 186 92 140C136 144 174 176 168 232Z" fill="url(#leafGrad)" filter="url(#softShadow)"/>
+  <path d="M104 154C126 174 146 198 164 226" stroke="#E8F7EF" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Right Eco Leaf -->
+  <path d="M352 212C408 206 438 164 428 118C384 124 346 156 352 212Z" fill="url(#leafGrad)" filter="url(#softShadow)"/>
+  <path d="M416 132C394 152 374 178 356 206" stroke="#E8F7EF" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Smartphone Clay Body -->
+  <g filter="url(#softShadow)">
+    <rect x="174" y="64" width="172" height="312" rx="34" fill="url(#phoneBody)" stroke="#CFE8DB" stroke-width="4"/>
+    <rect x="188" y="84" width="144" height="272" rx="22" fill="url(#screenGrad)"/>
+  </g>
+
+  <!-- Speaker notch -->
+  <rect x="234" y="72" width="52" height="6" rx="3" fill="#B6DEC9"/>
+
+  <!-- Screen Content: Recycling Symbol & Heartbeat -->
+  <circle cx="260" cy="194" r="46" fill="#FFFFFF" filter="url(#softShadow)"/>
+  <path d="M260 164C244 164 231 177 231 193C231 202 235 210 242 215L236 225L258 223L251 202L246 209C242 205 239 200 239 193C239 181 248 172 260 172C267 172 273 175 277 181L285 176C279 169 270 164 260 164Z" fill="#2D6A4F"/>
+  <path d="M289 189L267 191L274 212L279 205C283 209 286 214 286 221C286 233 277 242 265 242C258 242 252 239 248 233L240 238C246 245 255 250 265 250C281 250 294 237 294 221C294 212 290 204 283 199L289 189Z" fill="#52A87E"/>
+
+  <!-- Screen Progress Pills -->
+  <rect x="210" y="264" width="100" height="14" rx="7" fill="#FFFFFF"/>
+  <rect x="214" y="268" width="66" height="6" rx="3" fill="#52A87E"/>
+  <rect x="210" y="288" width="100" height="14" rx="7" fill="#FFFFFF"/>
+  <rect x="214" y="292" width="46" height="6" rx="3" fill="#89D2AF"/>
+  <rect x="226" y="316" width="68" height="22" rx="11" fill="#2D6A4F"/>
+  <rect x="242" y="325" width="36" height="4" rx="2" fill="#E8F7EF"/>
+
+  <!-- Small Floating Wrench Badge (Repair) -->
+  <g filter="url(#softShadow)">
+    <rect x="78" y="246" width="68" height="68" rx="22" fill="#FFFFFF"/>
+    <path d="M122 268C118 264 112 264 108 268L113 273L109 277L104 272C100 276 100 282 104 286C107 289 112 290 116 288L125 297C127 299 130 299 132 297C134 295 134 292 132 290L123 281C125 277 125 272 122 268Z" fill="#4A9B76"/>
+  </g>
+
+  <!-- Small Floating Heart Badge (Reuse) -->
+  <g filter="url(#softShadow)">
+    <rect x="376" y="242" width="68" height="68" rx="22" fill="#FFFFFF"/>
+    <path d="M410 290C410 290 394 280 394 269C394 264 398 260 403 260C406 260 409 262 410 264C411 262 414 260 417 260C422 260 426 264 426 269C426 280 410 290 410 290Z" fill="#E07A5F"/>
+  </g>
+</svg>

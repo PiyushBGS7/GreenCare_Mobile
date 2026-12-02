@@ -1,0 +1,32 @@
+# Operating System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor / IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.temp
+
+# Environment files
+.env
+.env.*
+
+# Optional local backup exports
+greencycle-devices-backup-*.json
+
+# Node / package artifacts (if ever added)
+node_modules/
